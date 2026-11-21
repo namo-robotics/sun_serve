@@ -55,7 +55,7 @@ manifest {
     "../tests/server_tls_tests.sun"
   ]
   libraries: [
-    "stdlib.moon"
+    "sun/stdlib"
   ]
   archives: [
     "${SUN_BUILD}/native/libz.a",

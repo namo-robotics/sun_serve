@@ -400,7 +400,7 @@ manifest {
     "cli_tests.sun"
   ]
   libraries: [
-    "stdlib.moon",
-    "sun_serve.moon"
+    "sun/stdlib",
+    "namo-robotics/sun_serve/sun_serve"
   ]
 }
