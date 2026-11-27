@@ -1,37 +1,37 @@
 {
+  "package_id": "namo-robotics/sun_serve",
+  "root": true,
   "supported_targets": [
     "x86_64-linux-gnu",
     "x86_64-linux-musl"
   ],
-  "root": true,
   "entrypoints": [
     {
+      "name": "sun_serve",
       "path": "src/sun_serve.sun",
       "type": "library",
-      "name": "sun_serve",
       "export": true,
       "steps": [
         "native-dependencies"
       ]
     },
     {
+      "name": "server",
       "path": "cmd/sun_serve/main.sun",
       "type": "binary",
-      "name": "server",
       "requires": [
         "sun_serve"
       ]
     },
     {
+      "name": "hello_handler",
       "path": "examples/hello_handler/main.sun",
       "type": "binary",
-      "name": "hello_handler",
       "requires": [
         "sun_serve"
       ]
     }
   ],
-  "package_id": "namo-robotics/sun_serve",
   "steps": [
     {
       "name": "native-dependencies",
