@@ -18,8 +18,8 @@
 set -euo pipefail
 
 PACKAGE_BASE=https://dl-cdn.alpinelinux.org/alpine/v3.24/main/x86_64
-OPENSSL_PACKAGE=openssl-libs-static-3.5.9-r0.apk
-OPENSSL_SHA256=1ff255d219f15604deb5b37d8bc55eacd3f722aa406ea036f241ed49bd586060
+OPENSSL_PACKAGE=openssl-libs-static-3.5.9-r1.apk
+OPENSSL_SHA256=0bfd81f8b0623d80afd5aa8f0ced1e36c4537bc42eaf376565f703477789cbd6
 ZLIB_PACKAGE=zlib-static-1.4-r0.apk
 ZLIB_SHA256=3e02130f63e764b969f14ae62fe1f50b58436f709895c9d9fa2b7496c98a03b5
 
